@@ -1,0 +1,10 @@
+// Validate profile image visibility
+MobileElement profileImage =
+        driver.findElement(By.id("com.example.app:id/profile_image"));
+
+if (!profileImage.isDisplayed()) {
+    System.out.println("BUG FOUND: DP not displayed after successful upload");
+} else {
+    System.out.println("DP displayed correctly");
+}
+
